@@ -3,6 +3,9 @@ import os
 PRIMARY = "https://pay.example"
 
 
+SECONDARY = "https://audit.example"
+
+
 def route(host):
     return host + "/status"
 
