@@ -5,7 +5,6 @@
   "java/Customers": "projects/java/Customers.java",
   "java/Gateway": "projects/java/Gateway.java",
   "java/Money": "projects/java/Money.java",
-  "python/__pycache__": "projects/python/__pycache__",
   "python/binding": "projects/python/binding.json",
   "python/graph": "projects/python/graph.py",
   "python/inventory": "projects/python/inventory.py",
