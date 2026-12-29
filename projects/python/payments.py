@@ -1,4 +1,4 @@
-def charge(amount, currency):
+def charge(amount):
     return {"amount": amount, "receipt": "paid"}
 
 
