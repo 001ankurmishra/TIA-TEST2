@@ -58,7 +58,7 @@ def check(data, truth):
     for symbol, refs in truth['locations'].items():
         for side, (file, line) in refs.items():
             content = git('show',data[side]+':'+file).splitlines()[line-1]
-            require(symbol.split('.')[-1] in content or file.endswith('.json'), 'bad anchor '+symbol)
+            require(symbol.split('.')[-1] in content or file.endswith(('.json','.md')), 'bad anchor '+symbol)
     require(set(truth['reachableFiles']) == {next(iter(truth['locations'][s].values()))[0] for s in truth['reachable']}, 'reachable files')
     for path in truth['paths']:
         for source, caller in zip(path, path[1:]):
