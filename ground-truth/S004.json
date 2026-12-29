@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "S004",
+  "primary": "E13",
+  "secondary": [
+    "E14"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "users.subscribed"
+  ],
+  "reachable": [
+    "notifications.deliver"
+  ],
+  "reachableFiles": [
+    "projects/python/notifications.py"
+  ],
+  "paths": [
+    [
+      "users.subscribed",
+      "notifications.deliver"
+    ]
+  ],
+  "broken": [],
+  "unaffected": [
+    "notifications.deliver"
+  ],
+  "relevant": [
+    "strict"
+  ],
+  "detecting": [],
+  "excluded": [],
+  "compatibility": "format",
+  "uncertainty": "",
+  "rationale": "Whitespace preserves subscription",
+  "locations": {
+    "notifications.deliver": {
+      "base": [
+        "projects/python/notifications.py",
+        4
+      ],
+      "head": [
+        "projects/python/notifications.py",
+        4
+      ]
+    },
+    "users.subscribed": {
+      "base": [
+        "projects/python/users.py",
+        1
+      ],
+      "head": [
+        "projects/python/users.py",
+        1
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S004.json",
+  "languages": [
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

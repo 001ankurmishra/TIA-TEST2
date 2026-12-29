@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "S002",
+  "repository": "001ankurmishra/TIA-TEST2",
+  "base": "78577829917dc253ded5be64d10ac84081a1c843",
+  "head": "519f340824b7ac4c2b07f8c9e14998415f4ccdeb",
+  "mergeBase": "78577829917dc253ded5be64d10ac84081a1c843",
+  "pins": {
+    "python": "519f340824b7ac4c2b07f8c9e14998415f4ccdeb",
+    "java": "78577829917dc253ded5be64d10ac84081a1c843",
+    "typescript": "78577829917dc253ded5be64d10ac84081a1c843",
+    "contracts": "78577829917dc253ded5be64d10ac84081a1c843",
+    "sql": "78577829917dc253ded5be64d10ac84081a1c843"
+  },
+  "files": [
+    "projects/python/inventory.py"
+  ]
+}

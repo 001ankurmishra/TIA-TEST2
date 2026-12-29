@@ -1,0 +1,58 @@
+{
+  "base": {
+    "tests": [
+      "compile",
+      "shortage",
+      "checkout",
+      "boundary",
+      "payment",
+      "billing",
+      "web",
+      "admin",
+      "report",
+      "ids",
+      "strict",
+      "archive",
+      "event",
+      "response",
+      "request",
+      "hosts",
+      "binding",
+      "cycle",
+      "control"
+    ],
+    "failures": {},
+    "total": "1.25"
+  },
+  "head": {
+    "tests": [
+      "compile",
+      "shortage",
+      "checkout",
+      "boundary",
+      "payment",
+      "billing",
+      "web",
+      "admin",
+      "report",
+      "ids",
+      "strict",
+      "archive",
+      "event",
+      "response",
+      "request",
+      "hosts",
+      "binding",
+      "cycle",
+      "control"
+    ],
+    "failures": {
+      "checkout": "TypeError: charge() missing 1 required positional argument: 'currency'",
+      "payment": "TypeError: charge() missing 1 required positional argument: 'currency'",
+      "web": "TypeError: charge() missing 1 required positional argument: 'currency'",
+      "admin": "TypeError: charge() missing 1 required positional argument: 'currency'",
+      "response": "TypeError: charge() missing 1 required positional argument: 'currency'"
+    },
+    "total": "1.25"
+  }
+}

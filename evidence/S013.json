@@ -1,0 +1,35 @@
+{
+  "base": {
+    "tests": [
+      "compile",
+      "shortage",
+      "checkout",
+      "boundary",
+      "payment",
+      "billing",
+      "web",
+      "admin",
+      "report",
+      "ids",
+      "strict",
+      "archive",
+      "event",
+      "response",
+      "request",
+      "hosts",
+      "binding",
+      "cycle",
+      "control"
+    ],
+    "failures": {},
+    "total": "1.25"
+  },
+  "head": {
+    "tests": [
+      "compile"
+    ],
+    "failures": {
+      "compile": "Gateway.java missing Customers.eligible(String)"
+    }
+  }
+}

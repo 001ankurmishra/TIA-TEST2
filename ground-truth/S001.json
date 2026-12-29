@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "id": "S001",
+  "primary": "E13",
+  "secondary": [
+    "E14"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "payments.charge"
+  ],
+  "reachable": [
+    "orders.checkout",
+    "payments.request"
+  ],
+  "reachableFiles": [
+    "projects/python/orders.py",
+    "projects/python/payments.py"
+  ],
+  "paths": [
+    [
+      "payments.charge",
+      "payments.request",
+      "orders.checkout"
+    ]
+  ],
+  "broken": [
+    "payments.request",
+    "orders.checkout"
+  ],
+  "unaffected": [],
+  "relevant": [
+    "checkout",
+    "payment",
+    "web",
+    "admin",
+    "response"
+  ],
+  "detecting": [
+    "checkout",
+    "payment",
+    "web",
+    "admin",
+    "response"
+  ],
+  "excluded": [],
+  "compatibility": "breaking",
+  "uncertainty": "",
+  "rationale": "Required currency omitted by request and direct probes Direct provider probes fail before client execution. Direct provider probes fail before client execution.",
+  "locations": {
+    "payments.request": {
+      "base": [
+        "projects/python/payments.py",
+        5
+      ],
+      "head": [
+        "projects/python/payments.py",
+        5
+      ]
+    },
+    "payments.charge": {
+      "base": [
+        "projects/python/payments.py",
+        1
+      ],
+      "head": [
+        "projects/python/payments.py",
+        1
+      ]
+    },
+    "orders.checkout": {
+      "base": [
+        "projects/python/orders.py",
+        5
+      ],
+      "head": [
+        "projects/python/orders.py",
+        5
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S001.json",
+  "languages": [
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

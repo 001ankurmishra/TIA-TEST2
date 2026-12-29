@@ -1,0 +1,54 @@
+{
+  "base": {
+    "tests": [
+      "compile",
+      "shortage",
+      "checkout",
+      "boundary",
+      "payment",
+      "billing",
+      "web",
+      "admin",
+      "report",
+      "ids",
+      "strict",
+      "archive",
+      "event",
+      "response",
+      "request",
+      "hosts",
+      "binding",
+      "cycle",
+      "control"
+    ],
+    "failures": {},
+    "total": "1.25"
+  },
+  "head": {
+    "tests": [
+      "compile",
+      "shortage",
+      "checkout",
+      "boundary",
+      "payment",
+      "billing",
+      "web",
+      "admin",
+      "report",
+      "ids",
+      "strict",
+      "archive",
+      "event",
+      "response",
+      "request",
+      "hosts",
+      "binding",
+      "cycle",
+      "control"
+    ],
+    "failures": {
+      "web": "RuntimeError: missing receipt"
+    },
+    "total": "1.25"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "id": "S010",
+  "primary": "E16",
+  "secondary": [
+    "E15"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "payments.charge",
+    "api.json"
+  ],
+  "reachable": [
+    "admin.admin",
+    "api.status",
+    "orders.checkout",
+    "payments.request",
+    "web.web"
+  ],
+  "reachableFiles": [
+    "projects/python/orders.py",
+    "projects/python/payments.py",
+    "projects/typescript/admin.ts",
+    "projects/typescript/api.ts",
+    "projects/typescript/web.ts"
+  ],
+  "paths": [
+    [
+      "payments.charge",
+      "api.status",
+      "web.web"
+    ],
+    [
+      "payments.charge",
+      "api.status",
+      "admin.admin"
+    ],
+    [
+      "payments.charge",
+      "payments.request",
+      "orders.checkout"
+    ]
+  ],
+  "broken": [],
+  "unaffected": [
+    "admin.admin",
+    "inventory.reserve",
+    "orders.checkout",
+    "web.web"
+  ],
+  "relevant": [
+    "web",
+    "admin",
+    "response",
+    "checkout",
+    "boundary"
+  ],
+  "detecting": [],
+  "excluded": [],
+  "compatibility": "compatible",
+  "uncertainty": "",
+  "rationale": "Web requires receipt, admin defaults to pending, checkout passes body through",
+  "locations": {
+    "payments.request": {
+      "base": [
+        "projects/python/payments.py",
+        5
+      ],
+      "head": [
+        "projects/python/payments.py",
+        5
+      ]
+    },
+    "admin.admin": {
+      "base": [
+        "projects/typescript/admin.ts",
+        2
+      ],
+      "head": [
+        "projects/typescript/admin.ts",
+        2
+      ]
+    },
+    "orders.checkout": {
+      "base": [
+        "projects/python/orders.py",
+        5
+      ],
+      "head": [
+        "projects/python/orders.py",
+        5
+      ]
+    },
+    "inventory.reserve": {
+      "base": [
+        "projects/python/inventory.py",
+        1
+      ],
+      "head": [
+        "projects/python/inventory.py",
+        1
+      ]
+    },
+    "payments.charge": {
+      "base": [
+        "projects/python/payments.py",
+        1
+      ],
+      "head": [
+        "projects/python/payments.py",
+        1
+      ]
+    },
+    "api.status": {
+      "base": [
+        "projects/typescript/api.ts",
+        1
+      ],
+      "head": [
+        "projects/typescript/api.ts",
+        1
+      ]
+    },
+    "web.web": {
+      "base": [
+        "projects/typescript/web.ts",
+        2
+      ],
+      "head": [
+        "projects/typescript/web.ts",
+        2
+      ]
+    },
+    "api.json": {
+      "base": [
+        "projects/contracts/api.json",
+        1
+      ],
+      "head": [
+        "projects/contracts/api.json",
+        1
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S010.json",
+  "languages": [
+    "contracts",
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

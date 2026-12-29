@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "id": "S008",
+  "primary": "E12",
+  "secondary": [
+    "E18"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "routing.SECONDARY",
+    "api.json"
+  ],
+  "reachable": [
+    "routing.configured"
+  ],
+  "reachableFiles": [
+    "projects/python/routing.py"
+  ],
+  "paths": [
+    [
+      "api.json",
+      "routing.configured"
+    ]
+  ],
+  "broken": [],
+  "unaffected": [
+    "routing.configured"
+  ],
+  "relevant": [
+    "hosts"
+  ],
+  "detecting": [],
+  "excluded": [],
+  "compatibility": "ambiguous",
+  "uncertainty": "routing.dynamic uses runtime TARGET",
+  "rationale": "PRIMARY fixes pay host for configured",
+  "locations": {
+    "routing.SECONDARY": {
+      "head": [
+        "projects/python/routing.py",
+        6
+      ]
+    },
+    "routing.configured": {
+      "base": [
+        "projects/python/routing.py",
+        10
+      ],
+      "head": [
+        "projects/python/routing.py",
+        13
+      ]
+    },
+    "api.json": {
+      "base": [
+        "projects/contracts/api.json",
+        1
+      ],
+      "head": [
+        "projects/contracts/api.json",
+        1
+      ]
+    },
+    "routing.dynamic": {
+      "head": [
+        "projects/python/routing.py",
+        17
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S008.json",
+  "languages": [
+    "contracts",
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

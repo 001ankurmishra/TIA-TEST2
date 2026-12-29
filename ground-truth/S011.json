@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "S011",
+  "primary": "E22",
+  "secondary": [
+    "E14"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "view.sales"
+  ],
+  "reachable": [
+    "ids.id",
+    "report.total"
+  ],
+  "reachableFiles": [
+    "projects/sql/ids.sql",
+    "projects/sql/report.sql"
+  ],
+  "paths": [
+    [
+      "view.sales",
+      "report.total"
+    ],
+    [
+      "view.sales",
+      "ids.id"
+    ]
+  ],
+  "broken": [
+    "report.total"
+  ],
+  "unaffected": [
+    "ids.id"
+  ],
+  "relevant": [
+    "report",
+    "ids"
+  ],
+  "detecting": [
+    "report"
+  ],
+  "excluded": [],
+  "compatibility": "breaking",
+  "uncertainty": "",
+  "rationale": "Report selects removed total while id survives",
+  "locations": {
+    "report.total": {
+      "base": [
+        "projects/sql/report.sql",
+        1
+      ],
+      "head": [
+        "projects/sql/report.sql",
+        1
+      ]
+    },
+    "view.sales": {
+      "base": [
+        "projects/sql/view.sql",
+        1
+      ],
+      "head": [
+        "projects/sql/view.sql",
+        1
+      ]
+    },
+    "ids.id": {
+      "base": [
+        "projects/sql/ids.sql",
+        1
+      ],
+      "head": [
+        "projects/sql/ids.sql",
+        1
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S011.json",
+  "languages": [
+    "sql"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

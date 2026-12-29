@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "S015",
+  "primary": "E12",
+  "secondary": [
+    "E18"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "binding"
+  ],
+  "reachable": [
+    "lookup.provider"
+  ],
+  "reachableFiles": [
+    "projects/python/lookup.py"
+  ],
+  "paths": [
+    [
+      "binding",
+      "lookup.provider"
+    ]
+  ],
+  "broken": [],
+  "unaffected": [],
+  "relevant": [
+    "binding"
+  ],
+  "detecting": [],
+  "excluded": [],
+  "compatibility": "unknown",
+  "uncertainty": "lookup.provider target unresolved",
+  "rationale": "Provider pin unavailable",
+  "locations": {
+    "binding": {
+      "base": [
+        "projects/python/binding.json",
+        1
+      ]
+    },
+    "lookup.provider": {
+      "base": [
+        "projects/python/lookup.py",
+        5
+      ],
+      "head": [
+        "projects/python/lookup.py",
+        5
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S015.json",
+  "languages": [
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "base": {
+    "tests": [
+      "compile",
+      "shortage",
+      "checkout",
+      "boundary",
+      "payment",
+      "billing",
+      "web",
+      "admin",
+      "report",
+      "ids",
+      "strict",
+      "archive",
+      "event",
+      "response",
+      "request",
+      "hosts",
+      "binding",
+      "cycle",
+      "control"
+    ],
+    "failures": {},
+    "total": "1.25"
+  },
+  "head": {
+    "tests": [
+      "compile",
+      "shortage",
+      "checkout",
+      "boundary",
+      "payment",
+      "billing",
+      "web",
+      "admin",
+      "report",
+      "ids",
+      "strict",
+      "archive",
+      "event",
+      "response",
+      "request",
+      "hosts",
+      "binding",
+      "cycle",
+      "control"
+    ],
+    "failures": {
+      "shortage": "AttributeError: module 'inventory' has no attribute 'reserve'",
+      "checkout": "AttributeError: module 'inventory' has no attribute 'reserve'",
+      "boundary": "AttributeError: module 'inventory' has no attribute 'reserve'"
+    },
+    "total": "1.25"
+  }
+}

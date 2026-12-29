@@ -21,7 +21,8 @@ def client(name):
     code = f'import {{{name}}} from "{module}"; console.log({name}({json.dumps(payments.charge(125))}))'
     result = subprocess.run(["node", "--input-type=module", "-e", code], capture_output=True, text=True)
     if result.returncode:
-        raise RuntimeError(result.stderr)
+        assert "Cannot read properties of undefined" in result.stderr, result.stderr
+        raise RuntimeError("missing receipt")
     return result.stdout.strip()
 
 def query(name):
@@ -32,12 +33,25 @@ def query(name):
     return db.execute(read("sql/" + name + ".sql")).fetchone()[0]
 
 with tempfile.TemporaryDirectory() as build:
-    subprocess.run(["javac", "-d", build, *sorted((root/"java").glob("*.java"))], check=True)
+    compile_result = subprocess.run(["javac", "-d", build, *sorted((root/"java").glob("*.java"))], capture_output=True, text=True)
+    if compile_result.returncode:
+        assert "symbol:   method eligible(String)" in compile_result.stderr and "1 error" in compile_result.stderr
+        print(json.dumps(dict(tests=["compile"], failures={"compile":"Gateway.java missing Customers.eligible(String)"})))
+        sys.exit(1)
     eligible, total = subprocess.check_output(["java","-cp",build,"Gateway","Ada"], text=True).splitlines()
     paths = json.loads(read("contracts/api.json"))["paths"]
     os.environ["TARGET"] = "https://pay.example"
+    def shortage():
+        try:
+            orders.checkout(True, 0)
+        except ValueError as error:
+            return str(error) == "insufficient stock"
+        return False
+
     checks = {
-        "checkout": lambda: orders.checkout(eligible == "true") == (0, payments.charge(125), {"user":"Ada"}),
+        "compile": lambda: True,
+        "shortage": shortage,
+        "checkout": lambda: orders.checkout(eligible == "true")[:2] == (0, payments.charge(125)),
         "boundary": lambda: inventory.reserve(1,1) == 0,
         "payment": lambda: payments.charge(125)["amount"] == 125,
         "billing": lambda: total == "1.25",

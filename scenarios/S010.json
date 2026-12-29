@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "S010",
+  "repository": "001ankurmishra/TIA-TEST2",
+  "base": "78577829917dc253ded5be64d10ac84081a1c843",
+  "head": "174661e7fb119dc774bd369dffd3c53bd9a1c1e0",
+  "mergeBase": "78577829917dc253ded5be64d10ac84081a1c843",
+  "pins": {
+    "python": "174661e7fb119dc774bd369dffd3c53bd9a1c1e0",
+    "java": "78577829917dc253ded5be64d10ac84081a1c843",
+    "typescript": "78577829917dc253ded5be64d10ac84081a1c843",
+    "contracts": "174661e7fb119dc774bd369dffd3c53bd9a1c1e0",
+    "sql": "78577829917dc253ded5be64d10ac84081a1c843"
+  },
+  "files": [
+    "projects/contracts/api.json",
+    "projects/python/payments.py"
+  ]
+}

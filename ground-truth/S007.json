@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "S007",
+  "primary": "E17",
+  "secondary": [
+    "E14"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "inventory.reserve"
+  ],
+  "reachable": [
+    "orders.checkout"
+  ],
+  "reachableFiles": [
+    "projects/python/orders.py"
+  ],
+  "paths": [
+    [
+      "inventory.reserve",
+      "orders.checkout"
+    ]
+  ],
+  "broken": [
+    "orders.checkout"
+  ],
+  "unaffected": [
+    "payments.charge"
+  ],
+  "relevant": [
+    "boundary",
+    "checkout",
+    "shortage"
+  ],
+  "detecting": [
+    "boundary",
+    "checkout"
+  ],
+  "excluded": [
+    "payment"
+  ],
+  "compatibility": "breaking",
+  "uncertainty": "",
+  "rationale": "Exact stock now rejected",
+  "locations": {
+    "inventory.reserve": {
+      "base": [
+        "projects/python/inventory.py",
+        1
+      ],
+      "head": [
+        "projects/python/inventory.py",
+        1
+      ]
+    },
+    "orders.checkout": {
+      "base": [
+        "projects/python/orders.py",
+        5
+      ],
+      "head": [
+        "projects/python/orders.py",
+        5
+      ]
+    },
+    "payments.charge": {
+      "base": [
+        "projects/python/payments.py",
+        1
+      ],
+      "head": [
+        "projects/python/payments.py",
+        1
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S007.json",
+  "languages": [
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}
