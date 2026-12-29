@@ -1,5 +1,5 @@
 def charge(amount):
-    return {"amount": amount, "receipt": "paid"}
+    return {"amount": amount, "receipt": "paid", "memo":"ok"}
 
 
 def request(body):
