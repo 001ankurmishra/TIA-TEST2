@@ -1,1 +1,1 @@
-Local development uses disposable databases.
+Offline development uses disposable databases.
