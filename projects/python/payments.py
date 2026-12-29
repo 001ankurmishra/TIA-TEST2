@@ -3,7 +3,7 @@ def charge(amount):
 
 
 def request(body):
-    required = {"amount"}
+    required = {"amount", "currency"}
     if not required <= body.keys():
         raise ValueError("missing payment field")
     return charge(body["amount"])
