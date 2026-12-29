@@ -11,4 +11,4 @@ def checkout(eligible, stock=1):
 
 
 def publish():
-    return {"user": "Ada"}
+    return {"buyer": "Ada"}
