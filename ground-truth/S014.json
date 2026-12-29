@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "S014",
+  "primary": "E14",
+  "secondary": [
+    "E17"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "inventory.reserve"
+  ],
+  "reachable": [
+    "orders.checkout"
+  ],
+  "reachableFiles": [
+    "projects/python/orders.py"
+  ],
+  "paths": [
+    [
+      "inventory.reserve",
+      "orders.checkout"
+    ]
+  ],
+  "broken": [
+    "orders.checkout"
+  ],
+  "unaffected": [],
+  "relevant": [
+    "shortage"
+  ],
+  "detecting": [
+    "shortage"
+  ],
+  "excluded": [],
+  "compatibility": "breaking",
+  "uncertainty": "",
+  "rationale": "Shortage should abort checkout",
+  "locations": {
+    "orders.checkout": {
+      "base": [
+        "projects/python/orders.py",
+        5
+      ],
+      "head": [
+        "projects/python/orders.py",
+        5
+      ]
+    },
+    "inventory.reserve": {
+      "base": [
+        "projects/python/inventory.py",
+        1
+      ],
+      "head": [
+        "projects/python/inventory.py",
+        1
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S014.json",
+  "languages": [
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

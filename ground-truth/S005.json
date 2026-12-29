@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "S005",
+  "primary": "E14",
+  "secondary": [],
+  "priority": "P1",
+  "symbols": [],
+  "reachable": [],
+  "reachableFiles": [],
+  "paths": [],
+  "broken": [],
+  "unaffected": [],
+  "relevant": [
+    "payment"
+  ],
+  "detecting": [],
+  "excluded": [],
+  "compatibility": "documentation",
+  "uncertainty": "",
+  "rationale": "Local guide only",
+  "locations": {
+    "local": {
+      "base": [
+        "docs/local.md",
+        1
+      ],
+      "head": [
+        "docs/local.md",
+        1
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S005.json",
+  "languages": [
+    "local.md"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

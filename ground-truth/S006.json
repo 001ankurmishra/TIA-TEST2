@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "id": "S006",
+  "primary": "E16",
+  "secondary": [
+    "E15"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "payments.request",
+    "api.json"
+  ],
+  "reachable": [
+    "orders.checkout"
+  ],
+  "reachableFiles": [
+    "projects/python/orders.py"
+  ],
+  "paths": [
+    [
+      "payments.request",
+      "orders.checkout"
+    ]
+  ],
+  "broken": [
+    "orders.checkout"
+  ],
+  "unaffected": [],
+  "relevant": [
+    "checkout",
+    "request",
+    "shortage"
+  ],
+  "detecting": [
+    "checkout",
+    "request"
+  ],
+  "excluded": [],
+  "compatibility": "breaking",
+  "uncertainty": "",
+  "rationale": "Order payload lacks currency",
+  "locations": {
+    "api.json": {
+      "base": [
+        "projects/contracts/api.json",
+        1
+      ],
+      "head": [
+        "projects/contracts/api.json",
+        1
+      ]
+    },
+    "orders.checkout": {
+      "base": [
+        "projects/python/orders.py",
+        5
+      ],
+      "head": [
+        "projects/python/orders.py",
+        5
+      ]
+    },
+    "payments.request": {
+      "base": [
+        "projects/python/payments.py",
+        5
+      ],
+      "head": [
+        "projects/python/payments.py",
+        5
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S006.json",
+  "languages": [
+    "contracts",
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

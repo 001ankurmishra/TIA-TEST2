@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "S003",
+  "repository": "001ankurmishra/TIA-TEST2",
+  "base": "78577829917dc253ded5be64d10ac84081a1c843",
+  "head": "fdd601234848df20a136ecb8fced555910c24437",
+  "mergeBase": "78577829917dc253ded5be64d10ac84081a1c843",
+  "pins": {
+    "python": "78577829917dc253ded5be64d10ac84081a1c843",
+    "java": "fdd601234848df20a136ecb8fced555910c24437",
+    "typescript": "78577829917dc253ded5be64d10ac84081a1c843",
+    "contracts": "78577829917dc253ded5be64d10ac84081a1c843",
+    "sql": "78577829917dc253ded5be64d10ac84081a1c843"
+  },
+  "files": [
+    "projects/java/Money.java"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "S012",
+  "primary": "E22",
+  "secondary": [
+    "E16"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "orders.publish",
+    "event.json"
+  ],
+  "reachable": [
+    "notifications.archive",
+    "notifications.deliver",
+    "orders.checkout"
+  ],
+  "reachableFiles": [
+    "projects/python/notifications.py",
+    "projects/python/orders.py"
+  ],
+  "paths": [
+    [
+      "orders.publish",
+      "notifications.deliver"
+    ],
+    [
+      "orders.publish",
+      "notifications.archive"
+    ],
+    [
+      "orders.publish",
+      "orders.checkout"
+    ]
+  ],
+  "broken": [
+    "notifications.deliver"
+  ],
+  "unaffected": [
+    "notifications.archive",
+    "orders.checkout"
+  ],
+  "relevant": [
+    "strict",
+    "archive",
+    "event",
+    "checkout"
+  ],
+  "detecting": [
+    "strict"
+  ],
+  "excluded": [],
+  "compatibility": "breaking",
+  "uncertainty": "",
+  "rationale": "Archive defaults to anonymous while delivery indexes user",
+  "locations": {
+    "orders.checkout": {
+      "base": [
+        "projects/python/orders.py",
+        5
+      ],
+      "head": [
+        "projects/python/orders.py",
+        5
+      ]
+    },
+    "notifications.deliver": {
+      "base": [
+        "projects/python/notifications.py",
+        4
+      ],
+      "head": [
+        "projects/python/notifications.py",
+        4
+      ]
+    },
+    "notifications.archive": {
+      "base": [
+        "projects/python/notifications.py",
+        8
+      ],
+      "head": [
+        "projects/python/notifications.py",
+        8
+      ]
+    },
+    "event.json": {
+      "base": [
+        "projects/contracts/event.json",
+        1
+      ],
+      "head": [
+        "projects/contracts/event.json",
+        1
+      ]
+    },
+    "orders.publish": {
+      "base": [
+        "projects/python/orders.py",
+        10
+      ],
+      "head": [
+        "projects/python/orders.py",
+        10
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S012.json",
+  "languages": [
+    "contracts",
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

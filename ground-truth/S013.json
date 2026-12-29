@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "S013",
+  "primary": "E10",
+  "secondary": [
+    "E13"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "Customers.eligible"
+  ],
+  "reachable": [
+    "Gateway.main"
+  ],
+  "reachableFiles": [
+    "projects/java/Gateway.java"
+  ],
+  "paths": [
+    [
+      "Customers.eligible",
+      "Gateway.main"
+    ]
+  ],
+  "broken": [
+    "Gateway.main"
+  ],
+  "unaffected": [],
+  "relevant": [
+    "compile"
+  ],
+  "detecting": [
+    "compile"
+  ],
+  "excluded": [],
+  "compatibility": "breaking",
+  "uncertainty": "",
+  "rationale": "Gateway loses eligible at compile time",
+  "locations": {
+    "Gateway.main": {
+      "base": [
+        "projects/java/Gateway.java",
+        2
+      ],
+      "head": [
+        "projects/java/Gateway.java",
+        2
+      ]
+    },
+    "Customers.eligible": {
+      "base": [
+        "projects/java/Customers.java",
+        2
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S013.json",
+  "languages": [
+    "java"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

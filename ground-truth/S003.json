@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "S003",
+  "primary": "E14",
+  "secondary": [
+    "E11"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "Money.round"
+  ],
+  "reachable": [
+    "Billing.total",
+    "Gateway.main"
+  ],
+  "reachableFiles": [
+    "projects/java/Billing.java",
+    "projects/java/Gateway.java"
+  ],
+  "paths": [
+    [
+      "Money.round",
+      "Billing.total",
+      "Gateway.main"
+    ]
+  ],
+  "broken": [
+    "Billing.total",
+    "Gateway.main"
+  ],
+  "unaffected": [
+    "Customers.eligible"
+  ],
+  "relevant": [
+    "billing"
+  ],
+  "detecting": [
+    "billing"
+  ],
+  "excluded": [],
+  "compatibility": "behavior",
+  "uncertainty": "",
+  "rationale": "1.245 rounds to 1.24 instead of 1.25",
+  "locations": {
+    "Billing.total": {
+      "base": [
+        "projects/java/Billing.java",
+        2
+      ],
+      "head": [
+        "projects/java/Billing.java",
+        2
+      ]
+    },
+    "Customers.eligible": {
+      "base": [
+        "projects/java/Customers.java",
+        2
+      ],
+      "head": [
+        "projects/java/Customers.java",
+        2
+      ]
+    },
+    "Gateway.main": {
+      "base": [
+        "projects/java/Gateway.java",
+        2
+      ],
+      "head": [
+        "projects/java/Gateway.java",
+        2
+      ]
+    },
+    "Money.round": {
+      "base": [
+        "projects/java/Money.java",
+        4
+      ],
+      "head": [
+        "projects/java/Money.java",
+        4
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S003.json",
+  "languages": [
+    "java"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

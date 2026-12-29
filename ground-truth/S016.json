@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "id": "S016",
+  "primary": "E11",
+  "secondary": [
+    "E14"
+  ],
+  "priority": "P1",
+  "symbols": [
+    "graph.second"
+  ],
+  "reachable": [
+    "graph.first",
+    "graph.second"
+  ],
+  "reachableFiles": [
+    "projects/python/graph.py"
+  ],
+  "paths": [
+    [
+      "graph.second",
+      "graph.first",
+      "graph.second"
+    ]
+  ],
+  "broken": [],
+  "unaffected": [
+    "graph.isolated",
+    "graph.first"
+  ],
+  "relevant": [
+    "cycle",
+    "control"
+  ],
+  "detecting": [],
+  "excluded": [],
+  "compatibility": "compatible",
+  "uncertainty": "",
+  "rationale": "Finite recursion reaches first and second only",
+  "locations": {
+    "graph.isolated": {
+      "base": [
+        "projects/python/graph.py",
+        9
+      ],
+      "head": [
+        "projects/python/graph.py",
+        9
+      ]
+    },
+    "graph.first": {
+      "base": [
+        "projects/python/graph.py",
+        1
+      ],
+      "head": [
+        "projects/python/graph.py",
+        1
+      ]
+    },
+    "graph.second": {
+      "base": [
+        "projects/python/graph.py",
+        2
+      ],
+      "head": [
+        "projects/python/graph.py",
+        2
+      ]
+    }
+  },
+  "author": "Codex",
+  "review": "awaiting independent review",
+  "limitations": "Local doubles and bounded test inputs",
+  "evidence": "evidence/S016.json",
+  "languages": [
+    "python"
+  ],
+  "frameworks": [
+    "unittest-style assertions",
+    "local subprocess harness"
+  ]
+}

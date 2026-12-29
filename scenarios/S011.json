@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "S011",
+  "repository": "001ankurmishra/TIA-TEST2",
+  "base": "78577829917dc253ded5be64d10ac84081a1c843",
+  "head": "9a84fe1aa6b02226ecef14427ee82f8bae07238f",
+  "mergeBase": "78577829917dc253ded5be64d10ac84081a1c843",
+  "pins": {
+    "python": "78577829917dc253ded5be64d10ac84081a1c843",
+    "java": "78577829917dc253ded5be64d10ac84081a1c843",
+    "typescript": "78577829917dc253ded5be64d10ac84081a1c843",
+    "contracts": "78577829917dc253ded5be64d10ac84081a1c843",
+    "sql": "9a84fe1aa6b02226ecef14427ee82f8bae07238f"
+  },
+  "files": [
+    "projects/sql/view.sql"
+  ]
+}
