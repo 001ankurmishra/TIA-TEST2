@@ -46,7 +46,7 @@
   "excluded": [],
   "compatibility": "breaking",
   "uncertainty": "",
-  "rationale": "Required currency omitted by request and direct probes Direct provider probes fail before client execution. Direct provider probes fail before client execution.",
+  "rationale": "Required currency omitted by request and direct probes Direct provider probes fail before client execution.",
   "locations": {
     "payments.request": {
       "base": [

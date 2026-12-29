@@ -59,7 +59,7 @@
   "excluded": [],
   "compatibility": "compatible",
   "uncertainty": "",
-  "rationale": "Web requires receipt, admin defaults to pending, checkout passes body through",
+  "rationale": "Add optional memo and retain receipt",
   "locations": {
     "payments.request": {
       "base": [

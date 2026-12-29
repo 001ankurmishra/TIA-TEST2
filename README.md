@@ -20,7 +20,7 @@ All changes start at `fixture/base`. Each ID names a tag under `fixture/`. See [
 
 Head tag | Designed change | Detecting checks
 ---|---|---
-fixture/S001 | Required currency omitted by request and direct probes Direct provider probes fail before client execution. Direct provider probes fail before client execution. | checkout, payment, web, admin, response
+fixture/S001 | Required currency omitted by request and direct probes Direct provider probes fail before client execution. | checkout, payment, web, admin, response
 fixture/S002 | Rename reserve to inventory.allocate leaves stale calls | checkout, boundary, shortage
 fixture/S003 | 1.245 rounds to 1.24 instead of 1.25 | billing
 fixture/S004 | Whitespace preserves subscription | None
@@ -28,8 +28,8 @@ fixture/S005 | Local guide only | None
 fixture/S006 | Order payload lacks currency | checkout, request
 fixture/S007 | Exact stock now rejected | boundary, checkout
 fixture/S008 | PRIMARY fixes pay host for configured | None
-fixture/S009 | Web requires receipt, admin defaults to pending, checkout passes body through | web
-fixture/S010 | Web requires receipt, admin defaults to pending, checkout passes body through | None
+fixture/S009 | Add optional memo and retain receipt | web
+fixture/S010 | Add optional memo and retain receipt | None
 fixture/S011 | Report selects removed total while id survives | report
 fixture/S012 | Archive defaults to anonymous while delivery indexes user | strict
 fixture/S013 | Gateway loses eligible at compile time | compile
