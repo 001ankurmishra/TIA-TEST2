@@ -1,2 +1,2 @@
 def subscribed(user):
-    return user == "Ada"
+    return    user == "Ada"
