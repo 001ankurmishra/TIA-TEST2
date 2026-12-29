@@ -3,7 +3,7 @@ def first(n):
 
 
 def second(n):
-    return 0
+    return first(n-1) if n else 0
 
 
 def isolated():
