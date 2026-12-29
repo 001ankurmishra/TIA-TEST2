@@ -1,0 +1,1 @@
+CREATE PROCEDURE settle() BEGIN UPDATE orders SET paid=1 WHERE paid=0; END;
